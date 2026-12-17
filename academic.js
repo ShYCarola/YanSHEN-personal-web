@@ -355,10 +355,3 @@ lightboxImage.addEventListener('touchcancel',()=>{gesture=null})
 localize()
 document.documentElement.classList.remove('no-js')
 active()
-const fiber = $('#fabric')
-for(let i=0;i<=50;i++){
-  const t=i/50
-  const path=document.createElementNS('http://www.w3.org/2000/svg','path')
-  path.setAttribute('d','M 0 '+(465+t*85)+' C 300 '+(605-t*410)+', 540 '+(98+t*540)+', 875 '+(294+t*75)+' S 1100 '+(4+t*380)+', 1240 '+(95+t*194))
-  fiber.appendChild(path)
-}
