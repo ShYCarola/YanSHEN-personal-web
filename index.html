@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-CN" class="no-js">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>沈艳 Yan Shen | 香港科技大学 · 复合材料与绿色制造</title>
-<meta name="description" content="香港科技大学沈艳的学术主页。当前研究可持续复合材料与绿色制造、天然制造、碳纤维界面工程、材料–工艺–结构–性能相关性及尺寸效应。未来关注深空、月面、火星等环境下的地外制造和 AI4Comp。">
-<link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="academic.css">
+<meta name="theme-color" content="#63EBE9">
+<title>Yan Shen | Sustainable Composites · HKUST</title>
+<meta name="description" content="Yan Shen (沈艳) is a postdoctoral fellow at HKUST researching sustainable composites, green manufacturing, carbon fibre interfaces and size effects.">
+<link rel="icon" type="image/svg+xml" href="mark.svg?v=sky1">
+<link rel="stylesheet" href="academic.css?v=sky1">
 </head>
 <body>
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -21,7 +21,7 @@
 </svg>
 <header>
   <div class="container top">
-    <a class="brand" href="#profile"><img src="mark.svg" width="40" height="40" alt="">Yan Shen</a>
+    <a class="brand" href="#profile"><img src="mark.svg?v=sky1" width="40" height="40" alt="">Yan Shen</a>
     <nav id="nav" aria-label="Navigation">
       <a href="#profile" aria-current="location"><span lang="zh-CN">个人简介</span><span lang="en">Profile</span></a>
       <a href="#research"><span lang="zh-CN">研究兴趣</span><span lang="en">Research</span></a>
@@ -30,14 +30,14 @@
       <a href="#gallery"><span lang="zh-CN">活动相册</span><span lang="en">Gallery</span></a>
     </nav>
     <label id="language">
-      <input type="checkbox" id="lang-en" role="switch" aria-label="English / 中文" autocomplete="off">
+      <input type="checkbox" id="lang-en" role="switch" aria-label="English / 中文" autocomplete="off" checked>
       <svg aria-hidden="true"><use href="#globe"/></svg><span lang="zh-CN">EN</span><span lang="en">中文</span>
     </label>
     <script id="language-init">
-      // Restore the language before parsing the embedded CV and photos.
+      // Start in English unless the visitor explicitly chose Chinese.
       (() => {
         const control = document.getElementById('lang-en')
-        try { control.checked = localStorage.getItem('yan-academic-lang') === 'en' } catch {}
+        try { control.checked = localStorage.getItem('yan-academic-lang') !== 'zh' } catch {}
         control.addEventListener('change', () => {
           try { localStorage.setItem('yan-academic-lang', control.checked ? 'en' : 'zh') } catch {}
         })
@@ -49,7 +49,7 @@
 <main>
   <section id="profile">
     <svg class="weave" aria-hidden="true" viewBox="0 0 1200 480" preserveAspectRatio="none"><defs>
-      <linearGradient id="fiber"><stop stop-color="#158597" stop-opacity="0"/><stop offset=".35" stop-color="#319da9" stop-opacity=".27"/><stop offset="1" stop-color="#11638d" stop-opacity=".47"/></linearGradient>
+      <linearGradient id="fiber"><stop stop-color="#63EBE9" stop-opacity="0"/><stop offset=".35" stop-color="#63EBE9" stop-opacity=".61"/><stop offset="1" stop-color="#218CAB" stop-opacity=".42"/></linearGradient>
     </defs><g id="fabric" fill="none" stroke="url(#fiber)" stroke-width=".95"></g></svg>
     <div class="container hero">
       <div class="summary">
