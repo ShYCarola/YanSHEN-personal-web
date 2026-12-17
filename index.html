@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>沈艳 Yan Shen | 香港科技大学 · 复合材料与绿色制造</title>
+<meta name="description" content="香港科技大学沈艳的学术主页。当前研究可持续复合材料与绿色制造、天然制造、碳纤维界面工程、材料–工艺–结构–性能相关性及尺寸效应。未来关注深空、月面、火星等环境下的地外制造和 AI4Comp。">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="academic.css">
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></symbol>
+  <symbol id="menu-icon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="m10.5 13.5 3-3m-4 0 5-5a4 4 0 0 1 5.7 5.7l-3 3m-2.7-.7-5 5a4 4 0 0 1-5.7-5.7l3-3"/></symbol>
+</svg>
+<header>
+  <div class="container top">
+    <a class="brand" href="#profile"><img src="mark.svg" width="40" height="40" alt="">Yan Shen</a>
+    <nav id="nav" aria-label="Navigation">
+      <a href="#profile" aria-current="location"><span lang="zh-CN">个人简介</span><span lang="en">Profile</span></a>
+      <a href="#research"><span lang="zh-CN">研究兴趣</span><span lang="en">Research</span></a>
+      <a href="#publications"><span lang="zh-CN">学术成果</span><span lang="en">Publications</span></a>
+      <a href="#experience"><span lang="zh-CN">学术经历</span><span lang="en">Experience</span></a>
+      <a href="#gallery"><span lang="zh-CN">活动相册</span><span lang="en">Gallery</span></a>
+    </nav>
+    <label id="language">
+      <input type="checkbox" id="lang-en" role="switch" aria-label="English / 中文" autocomplete="off">
+      <svg aria-hidden="true"><use href="#globe"/></svg><span lang="zh-CN">EN</span><span lang="en">中文</span>
+    </label>
+    <script id="language-init">
+      // Restore the language before parsing the embedded CV and photos.
+      (() => {
+        const control = document.getElementById('lang-en')
+        try { control.checked = localStorage.getItem('yan-academic-lang') === 'en' } catch {}
+        control.addEventListener('change', () => {
+          try { localStorage.setItem('yan-academic-lang', control.checked ? 'en' : 'zh') } catch {}
+        })
+      })()
+    </script>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单"><svg><use href="#menu-icon"/></svg></button>
+  </div>
+</header>
+<main>
+  <section id="profile">
+    <svg class="weave" aria-hidden="true" viewBox="0 0 1200 480" preserveAspectRatio="none"><defs>
+      <linearGradient id="fiber"><stop stop-color="#158597" stop-opacity="0"/><stop offset=".35" stop-color="#319da9" stop-opacity=".27"/><stop offset="1" stop-color="#11638d" stop-opacity=".47"/></linearGradient>
+    </defs><g id="fabric" fill="none" stroke="url(#fiber)" stroke-width=".95"></g></svg>
+    <div class="container hero">
+      <div class="summary">
+        <h1><span><span lang="zh-CN">沈艳</span><span lang="en">Yan Shen</span></span><span class="latin"><span lang="zh-CN">Yan Shen</span><span lang="en">沈艳</span></span></h1>
+        <p class="role"><span lang="zh-CN">博士后研究员</span><span lang="en">Postdoctoral Fellow</span></p>
+        <p class="affiliation"><span><span lang="zh-CN">香港科技大学</span><span lang="en">Department of Mechanical and Aerospace Engineering</span></span><span class="sep"> · </span><span><span lang="zh-CN">机械及航空航天工程学系</span><span lang="en">The Hong Kong University of Science and Technology</span></span></p>
+        <p class="intro"><span lang="zh-CN">沈艳博士于 2018 年获南京农业大学工业设计学士学位（BA），2021 年获南京航空航天大学航空宇航制造工程硕士学位（MPhil），并于 2026 年 1 月获香港科技大学机械工程博士学位（PhD）。她致力于推动可持续复合材料与绿色制造的发展，重点研究材料全生命周期中的 M2PS 多尺度构效机制。她的终极梦想是在火星上盖房子。</span><span lang="en">Dr. Shen Yan received her BA in Industrial Design from NJAU in 2018, followed by an MPhil in Aerospace Manufacturing Engineering from NUAA in 2021. She then completed her PhD in Mechanical Engineering at HKUST in January 2026. Dr. Shen’s research is dedicated to advancing sustainable composites, with a particular focus on investigating the temporospatial M2PS relationships within material lifecycles. Her ultimate dream is BUILDING ON MARS.</span></p>
+        <div class="actions">
+          <a class="primary" href="mailto:meyans@ust.hk"><svg><use href="#mail"/></svg>meyans@ust.hk</a>
+          <a href="Yan-Shen-CV.pdf" download="Yan-Shen-CV.pdf"><svg><use href="#download"/></svg><span><span lang="zh-CN">下载英文简历</span><span lang="en">Download CV</span></span></a>
+        </div>
+      </div>
+      <figure class="portrait"><img src="yan-shen.webp" alt="沈艳 Yan Shen" fetchpriority="high" width="906" height="1210"></figure>
+    </div>
+  </section>
+
+  <section id="research" class="container block" aria-labelledby="research-title">
+    <h2 id="research-title"><span lang="zh-CN">研究兴趣</span><span lang="en">Research Interests</span></h2>
+    <div class="interests">
+      <div class="interest-group current-interests">
+        <h3><span lang="zh-CN">当前研究</span><span lang="en">Current research</span></h3>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">可持续复合材料与绿色制造</span><span lang="en">Sustainable composites and green manufacturing</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="shen-2024-fig12.png" width="1890" height="1481" decoding="async" alt="对比不同工艺制备的复合材料的拉伸和弯曲性能，以及各工艺的制造周期、资源消耗和温室气体排放。" data-alt-en="Process selection charts comparing tensile and flexural properties, manufacturing time, resource use and greenhouse gas emissions.">
+              <span class="fig-label" hidden><span lang="zh-CN">图 12</span><span lang="en">Fig. 12</span></span><span class="fig-name" hidden><span lang="zh-CN">绿色制造工艺选择</span><span lang="en">Green manufacturing process selection</span></span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">对比不同工艺制备的复合材料的拉伸和弯曲性能，以及各工艺的制造周期、资源消耗和温室气体排放。</span><span lang="en">Process selection charts comparing tensile and flexural properties, manufacturing time, resource use and greenhouse gas emissions.</span></figcaption>
+            <div class="paper-credit" hidden><a href="https://doi.org/10.1016/j.compositesa.2024.108146" target="_blank" rel="noopener noreferrer">Shen et al., <i>Composites Part A</i> (2024)<svg aria-hidden="true"><use href="#link"/></svg></a></div>
+          </figure>
+        </article>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">天然制造</span><span lang="en">Manufacturing with Nature</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="shen-2024-fig04.png" width="1772" height="1431" alt="不同固化工艺的温度曲线及户外试验现场照片" data-alt-en="Temperature curves for four curing conditions and photographs of outdoor trials." decoding="async">
+              <span class="fig-label" hidden><span lang="zh-CN">图 4</span><span lang="en">Fig. 4</span></span><span class="fig-name" hidden><span lang="zh-CN">成型温度曲线</span><span lang="en">Cure profiles</span></span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">不同成型条件下的温度变化，包括遮阴和阳光直晒。</span><span lang="en">Temperature histories for different curing conditions, including shade and direct sunlight.</span></figcaption>
+            <div class="paper-credit" hidden><a href="https://doi.org/10.1016/j.compositesa.2024.108146" target="_blank" rel="noopener noreferrer">Shen et al., <i>Composites Part A</i> (2024)<svg aria-hidden="true"><use href="#link"/></svg></a></div>
+          </figure>
+        </article>
+        <article>
+          <h4><span lang="zh-CN">碳纤维界面工程</span><span lang="en">Carbon fibre interface engineering</span></h4>
+        </article>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">材料–工艺–结构–性能相关性</span><span lang="en">Material–process–structure–property relationships</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="shen-review-fig27.jpg" width="1512" height="485" decoding="async" alt="纤维增强聚合物复合材料的材料、工艺、结构与性能关联框架。" data-alt-en="The material–process–structure–property (MPSP) framework for fibre-reinforced polymer composites.">
+              <span class="fig-label" hidden><span lang="zh-CN">图 27</span><span lang="en">Fig. 27</span></span><span class="fig-name" hidden><span lang="zh-CN">MPSP 关联框架</span><span lang="en">MPSP framework</span></span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">纤维增强聚合物复合材料的材料、工艺、结构与性能关联框架。</span><span lang="en">The material–process–structure–property (MPSP) framework for fibre-reinforced polymer composites.</span></figcaption>
+            <div class="paper-credit" hidden><a href="https://doi.org/10.1016/j.compositesa.2026.110259" target="_blank" rel="noopener noreferrer">Shen et al., <i>Composites Part A</i> (2027)<svg aria-hidden="true"><use href="#link"/></svg></a></div>
+          </figure>
+        </article>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">尺寸效应</span><span lang="en">Size effects</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="shen-2025-fig11.jpg" width="1420" height="632" decoding="async" alt="平纹碳布增强丙烯酸树脂复合材料的各项强度（a）及归一化强度（b）随铺层数的变化。" data-alt-en="Strengths (a) and normalised strengths (b) of plain-weave carbon fabric and acrylic resin composites as a function of ply count.">
+              <span class="fig-label" hidden><span lang="zh-CN">图 11</span><span lang="en">Fig. 11</span></span><span class="fig-name" hidden><span lang="zh-CN">铺层数与力学强度</span><span lang="en">Ply count and strength</span></span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">平纹碳布增强丙烯酸树脂复合材料的各项强度（a）及归一化强度（b）随铺层数的变化。</span><span lang="en">Strengths (a) and normalised strengths (b) of plain-weave carbon fabric and acrylic resin composites as a function of ply count.</span></figcaption>
+            <div class="paper-credit" hidden><a href="https://doi.org/10.1016/j.compositesa.2025.109184" target="_blank" rel="noopener noreferrer">Shen et al., <i>Composites Part A</i> (2025)<svg aria-hidden="true"><use href="#link"/></svg></a></div>
+          </figure>
+        </article>
+      </div>
+      <div class="interest-group future-interests">
+        <h3><span lang="zh-CN">未来方向</span><span lang="en">Future directions</span></h3>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">地外制造</span><span lang="en">In-space and planetary manufacturing</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="adf-rse-2026-mars.jpg" width="314" height="260" decoding="async" alt="宇航员站在红色岩地上眺望火星的概念图" data-alt-en="An illustration of an astronaut on rocky terrain looking towards Mars.">
+              <span class="fig-label" hidden>ADF-RSE 2026</span><span class="fig-name" hidden>Building on Mars</span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">深空、月面和火星等环境下的地外制造。</span><span lang="en">In-space and planetary manufacturing in deep space, on the Moon and on Mars.</span></figcaption>
+            <div class="paper-credit" hidden><cite><span lang="zh-CN">沈艳 · ADF-RSE 2026 香港 · 报告第 5 页及海报</span><span lang="en">Yan Shen · ADF-RSE 2026, Hong Kong · Elevator Pitch, slide 5 and poster</span></cite></div>
+          </figure>
+        </article>
+        <article class="with-figure">
+          <h4><span lang="zh-CN">AI4Comp</span><span lang="en">AI4Comp</span></h4>
+          <figure>
+            <button type="button" class="open-figure" aria-haspopup="dialog" aria-controls="figure-view">
+              <img src="aicomp-2025-fusion.png" width="2480" height="1618" alt="卷积神经网络提取扫描电镜图像特征，多层感知机提取工艺特征，两者融合后预测拉伸强度。" data-alt-en="A convolutional network extracts features from SEM images. A multilayer perceptron encodes processing data. A fusion network combines both to predict tensile strength." decoding="async">
+              <span class="fig-label" hidden>AI-Comp 2025</span><span class="fig-name" hidden><span lang="zh-CN">多模态融合模型</span><span lang="en">Multimodal fusion model</span></span>
+              <svg aria-hidden="true"><use href="#magnify"/></svg>
+            </button>
+            <figcaption hidden><span lang="zh-CN">模型融合扫描电镜图像与工艺参数的特征，预测复合材料的拉伸强度。</span><span lang="en">The model combines features from SEM images and processing data to predict tensile strength.</span></figcaption>
+            <div class="paper-credit" hidden><cite><span lang="zh-CN">沈艳 · AI-Comp 2025 布里斯托尔会议报告 · 第 9 页</span><span lang="en">Yan Shen · AI-Comp 2025, Bristol · Slide 9</span></cite></div>
+          </figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications" class="tinted">
+    <div class="container block">
+      <div class="section-head"><h2><span lang="zh-CN">学术成果</span><span lang="en">Publications</span></h2>
+        <div class="tabs" role="group" aria-label="Publication type">
+          <button aria-pressed="true" aria-controls="papers" data-kind="journal"><span lang="zh-CN">第一作者论文</span><span lang="en">First-author papers</span></button>
+          <button aria-pressed="false" aria-controls="papers" data-kind="coauthor"><span lang="zh-CN">合作论文</span><span lang="en">Co-authored papers</span></button>
+          <button aria-pressed="false" aria-controls="papers" data-kind="other"><span lang="zh-CN">书章与专利</span><span lang="en">Chapter &amp; patent</span></button>
+        </div>
+      </div>
+      <div id="papers" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="container block">
+    <h2><span lang="zh-CN">学术经历</span><span lang="en">Academic Experience</span></h2>
+    <ol class="timeline">
+      <li><time><span lang="zh-CN">2026.06 至今</span><span lang="en">Jun 2026 – present</span></time><div><h3><span lang="zh-CN">博士后研究员</span><span lang="en">Postdoctoral Fellow</span></h3><p><span lang="zh-CN">香港科技大学 · 机械及航空航天工程学系</span><span lang="en">The Hong Kong University of Science and Technology · Mechanical and Aerospace Engineering</span></p></div></li>
+      <li><time><span lang="zh-CN">2026.02 – 2026.05</span><span lang="en">Feb – May 2026</span></time><div><h3><span lang="zh-CN">研究助理</span><span lang="en">Research Assistant</span></h3><p><span lang="zh-CN">香港科技大学 · 机械及航空航天工程学系</span><span lang="en">The Hong Kong University of Science and Technology · Mechanical and Aerospace Engineering</span></p></div></li>
+      <li><time><span lang="zh-CN">2021.09 – 2026.01</span><span lang="en">Sep 2021 – Jan 2026</span></time><div><h3><span lang="zh-CN">机械工程博士</span><span lang="en">PhD in Mechanical Engineering</span></h3><p><span lang="zh-CN">香港科技大学 · 导师 Jinglei Yang 教授</span><span lang="en">The Hong Kong University of Science and Technology · Supervised by Prof. Jinglei Yang</span></p></div></li>
+      <li><time><span lang="zh-CN">2018.09 – 2021.03</span><span lang="en">Sep 2018 – Mar 2021</span></time><div><h3><span lang="zh-CN">航空宇航制造工程硕士</span><span lang="en">MPhil in Aerospace Manufacturing Engineering</span></h3><p><span lang="zh-CN">南京航空航天大学</span><span lang="en">Nanjing University of Aeronautics and Astronautics</span></p></div></li>
+      <li><time><span lang="zh-CN">2014.09 – 2018.06</span><span lang="en">Sep 2014 – Jun 2018</span></time><div><h3><span lang="zh-CN">工业设计学士</span><span lang="en">BA in Industrial Design</span></h3><p><span lang="zh-CN">南京农业大学</span><span lang="en">Nanjing Agricultural University</span></p></div></li>
+    </ol>
+  </section>
+
+  <section id="gallery" class="container block" aria-labelledby="gallery-heading" data-filter="all">
+    <div class="section-head">
+      <h2 id="gallery-heading"><span lang="zh-CN">活动相册</span><span lang="en">Gallery</span></h2>
+      <div class="tabs filters" role="group" aria-label="活动照片分类 / Photo categories">
+        <button data-filter="all" aria-pressed="true"><span lang="zh-CN">全部活动 (18)</span><span lang="en">All events (18)</span></button>
+        <button data-filter="talks" aria-pressed="false"><span lang="zh-CN">报告与海报</span><span lang="en">Talks &amp; posters</span></button>
+        <button data-filter="exchange" aria-pressed="false"><span lang="zh-CN">学术交流</span><span lang="en">Academic exchange</span></button>
+        <button data-filter="industry" aria-pressed="false"><span lang="zh-CN">产业交流</span><span lang="en">Industry</span></button>
+        <button data-filter="mentoring" aria-pressed="false"><span lang="zh-CN">教学与指导</span><span lang="en">Teaching</span></button>
+        <button data-filter="awards" aria-pressed="false"><span lang="zh-CN">获奖</span><span lang="en">Awards</span></button>
+      </div>
+    </div>
+    <div class="gallery-grid" id="conference-grid">
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="icces-2026.webp" alt="" loading="lazy" decoding="async" data-zh-caption="会议合影 · 8 月 10 日报告《高性能热塑性复合材料的户外天然制造》" data-en-caption="Group photo · 10 August presentation, “Outdoor Natural Manufacturing of High-Performance Thermoplastic Composites”">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2026 · 香港</span><span lang="en">2026 · Hong Kong</span></span>
+        <span class="photo-title"><span lang="zh-CN">ICCES 2026 · 分会主席及口头报告人</span><span lang="en">ICCES 2026 · Session chair and oral presenter</span></span>
+      </button>
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="mae-day.webp" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2026 · 香港</span><span lang="en">2026 · Hong Kong</span></span>
+        <span class="photo-title"><span lang="zh-CN">香港科技大学 MAE Day 学术报告</span><span lang="en">Research talk at HKUST MAE Day</span></span>
+      </button>
+      <button class="photo" data-group="exchange" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="rse-adf.webp" alt="" loading="lazy" decoding="async" style="object-position:center 65%">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2026 · 香港科技大学</span><span lang="en">2026 · HKUST</span></span>
+        <span class="photo-title"><span lang="zh-CN">亚洲女性工程新星研讨会</span><span lang="en">Asian Deans’ Forum · Rising Stars Women in Engineering</span></span>
+      </button>
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="trilateral-symposium.webp" alt="" loading="lazy" decoding="async" style="object-position:center 85%">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2025 · 广州</span><span lang="en">2025 · Guangzhou</span></span>
+        <span class="photo-title"><span lang="zh-CN">第三届中日韩复合材料研讨会报告</span><span lang="en">Third China–Korea–Japan Joint Symposium on Composite Materials</span></span>
+      </button>
+      <button class="photo" id="aicomp-album" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="aicomp-dinner.webp" alt="" loading="lazy" decoding="async" data-zh-caption="AI-Comp 会议聚餐合影" data-en-caption="Group photo at the AI-Comp conference dinner">
+          <img src="aicomp-talk.webp" alt="" loading="lazy" decoding="async" data-zh-caption="AI-Comp 口头报告 · 复合材料绿色制造" data-en-caption="Oral presentation on sustainable composite manufacturing at AI-Comp" hidden>
+          <img src="aicomp-opening.webp" alt="" loading="lazy" decoding="async" data-zh-caption="AI-Comp 开幕致辞 · Michael R. Wisnom 教授" data-en-caption="AI-Comp welcome address by Prof. Michael R. Wisnom" hidden>
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2025 · 布里斯托尔</span><span lang="en">2025 · Bristol</span></span>
+        <span class="photo-title"><span lang="zh-CN">AI-Comp 复合材料人工智能会议</span><span lang="en">AI-Comp · Artificial Intelligence for Composite Materials</span></span>
+      </button>
+      <button class="photo" data-group="industry" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="comac-team.webp" alt="" loading="lazy" decoding="async" data-zh-caption="商飞科技周团队合影" data-en-caption="Team photo at COMAC Science and Technology Week">
+          <img src="comac-exhibit.webp" alt="" loading="lazy" decoding="async" style="object-position:center 29%" data-zh-caption="商飞科技周复合材料成果展示" data-en-caption="Composites exhibit at COMAC Science and Technology Week" hidden>
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2024 · 中国商飞</span><span lang="en">2024 · COMAC</span></span>
+        <span class="photo-title"><span lang="zh-CN">商飞科技周</span><span lang="en">COMAC Science and Technology Week</span></span>
+      </button>
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="cccm5.webp" alt="" loading="lazy" decoding="async" data-zh-caption="会议合影 · 7 月 27 日报告《重新认识厚度对平纹编织纤维/丙烯酸树脂复合材料力学性能的影响》" data-en-caption="Group photo · 27 July presentation, “New insights of the thickness effect on the mechanical performance of plain weave fabric/acrylic resin composites”">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2024 · 乌鲁木齐</span><span lang="en">2024 · Urumqi</span></span>
+        <span class="photo-title"><span lang="zh-CN">第五届中国国际复合材料科技大会（CCCM-5）· 口头报告</span><span lang="en">CCCM-5 · Oral presentation at the 5th China International Congress on Composite Materials</span></span>
+      </button>
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="materials-genome.webp" alt="" loading="lazy" decoding="async" style="object-position:center 30%">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2023 · 重庆</span><span lang="en">2023 · Chongqing</span></span>
+        <span class="photo-title"><span lang="zh-CN">第七届材料基因工程高层论坛海报展示</span><span lang="en">Poster at the 7th Forum of Materials Genome Engineering</span></span>
+      </button>
+      <button class="photo" data-group="talks" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="accm.webp" alt="" loading="lazy" decoding="async" data-zh-caption="第十二届亚澳复合材料会议口头报告" data-en-caption="Oral presentation at the 12th Asian-Australasian Conference on Composite Materials">
+          <img src="accm-certificate.webp" alt="" loading="lazy" decoding="async" data-zh-caption="ACCM 12 颁证合影" data-en-caption="Certificate presentation at ACCM 12" hidden>
+          <img src="accm-discussion.webp" alt="" loading="lazy" decoding="async" style="object-position:center 18%" data-zh-caption="ACCM 12 与杨晶磊、Michael R. Wisnom 教授合影" data-en-caption="With Profs. Jinglei Yang and Michael R. Wisnom at ACCM 12" hidden>
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2023 · 杭州</span><span lang="en">2023 · Hangzhou</span></span>
+        <span class="photo-title"><span lang="zh-CN">第十二届亚澳复合材料会议（ACCM 12）</span><span lang="en">12th Asian-Australasian Conference on Composite Materials (ACCM 12)</span></span>
+      </button>
+      <button class="photo" data-group="industry" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="industry-day.webp" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2023 · 香港</span><span lang="en">2023 · Hong Kong</span></span>
+        <span class="photo-title"><span lang="zh-CN">香港科技大学产业交流日</span><span lang="en">HKUST Industry Engagement Day</span></span>
+      </button>
+      <button class="photo" data-group="industry" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="bip-asia.webp" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">2022 · BIP Asia</span><span lang="en">2022 · BIP Asia</span></span>
+        <span class="photo-title"><span lang="zh-CN">亚洲知识产权营商论坛成果展示</span><span lang="en">Exhibiting at the Business of IP Asia Forum</span></span>
+      </button>
+      <button class="photo" data-group="exchange" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="tsai.webp" alt="" loading="lazy" decoding="async" style="object-position:center 35%">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">学术交流</span><span lang="en">Research discussion</span></span>
+        <span class="photo-title"><span lang="zh-CN">与蔡为仑教授讨论双角度铺层与制造因素</span><span lang="en">Discussing double-double laminates and manufacturing with Prof. Stephen W. Tsai</span></span>
+      </button>
+      <button class="photo" data-group="industry" aria-haspopup="dialog">
+        <span class="frame">
+          <img src="shipyard.webp" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="photo-info"><span lang="zh-CN">产业交流</span><span lang="en">Industry visit</span></span>
+        <span class="photo-title"><span lang="zh-CN">财利船厂大型复合材料构件成型讨论</span><span lang="en">Shipyard discussion on manufacturing large composite structures</span></span>
+      </button>
+    </div>
+    <section class="gallery-group" id="mentoring" aria-labelledby="mentoring-title">
+      <h3 id="mentoring-title"><span lang="zh-CN">教学与指导</span><span lang="en">Teaching and mentoring</span></h3>
+      <p class="mentoring-intro"><span lang="zh-CN">我在香港科大指导了两届本科毕业设计和多项硕士独立研究项目，并担任《精密工程导论》（2022 年）和《复合材料导论》（2024 年）的助教。</span><span lang="en">At HKUST, I have mentored students in the UG Final Year Design Project and the MSc Independent Project. I also served as a teaching assistant for Introduction to Precision Engineering (2022) and Introduction to Composites (2024).</span></p>
+      <div class="gallery-grid" id="mentoring-grid" role="group" aria-label="本科毕业设计 / UG Final Year Design Project">
+        <button class="photo" data-group="mentoring" aria-haspopup="dialog">
+          <span class="frame">
+            <img src="firedrone-final.jpg" alt="" loading="lazy" decoding="async">
+            <img src="firedrone-midterm.jpg" alt="" loading="lazy" decoding="async" hidden>
+          </span>
+          <span class="photo-info"><span lang="zh-CN">2024.09 – 2025.05</span><span lang="en">Sep 2024 – May 2025</span></span>
+          <span class="photo-title">Firedrone design</span>
+        </button>
+        <button class="photo" data-group="mentoring" aria-haspopup="dialog">
+          <span class="frame"><img src="capstone-team.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="photo-info"><span lang="zh-CN">2023.09 – 2024.05</span><span lang="en">Sep 2023 – May 2024</span></span>
+          <span class="photo-title"><span lang="zh-CN">热塑性复合材料绿色回收</span><span lang="en">Green recycling of thermoplastic composites</span></span>
+        </button>
+      </div>
+    </section>
+    <section class="gallery-group" id="awards" aria-labelledby="awards-title">
+      <h3 id="awards-title"><span lang="zh-CN">获奖</span><span lang="en">Awards</span></h3>
+      <div class="gallery-grid" id="awards-grid">
+          <button class="photo" id="green-forum-album" data-group="talks awards" aria-haspopup="dialog">
+            <span class="frame">
+              <img src="green-poster.webp" alt="" loading="lazy" decoding="async" data-zh-caption="第三届绿色复合材料论坛学术海报二等奖颁奖合影" data-en-caption="Poster award ceremony at the Third Green Composites Forum">
+              <img src="green-forum.webp" alt="" loading="lazy" decoding="async" data-zh-caption="第三届绿色复合材料论坛现场" data-en-caption="Third Green Composites Forum" hidden>
+              <img src="green-keynote.webp" alt="" loading="lazy" decoding="async" data-zh-caption="复合材料结构全生命周期碳足迹报告" data-en-caption="Talk on the life cycle carbon footprint of composite structures" hidden>
+            </span>
+            <span class="forum-info"><span class="photo-info"><span lang="zh-CN">2024 · 常州</span><span lang="en">2024 · Changzhou</span></span></span>
+            <span class="photo-title"><span lang="zh-CN">第三届绿色复合材料论坛 · 学术海报二等奖</span><span lang="en">Third Green Composites Forum · Second prize for an academic poster</span></span>
+          </button>
+          <button class="photo" data-group="awards" aria-haspopup="dialog">
+            <span class="frame"><img src="tong-fei-cup.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="photo-info"><span lang="zh-CN">2023 · 优胜奖</span><span lang="en">2023 · Merit Award</span></span>
+            <span class="photo-title"><span lang="zh-CN">“同飞杯”优胜奖团队合影</span><span lang="en">“Tong Fei Cup” competition team</span></span>
+          </button>
+          <button class="photo" data-group="awards" aria-haspopup="dialog">
+            <span class="frame"><img src="internet-plus.webp" alt="" loading="lazy" decoding="async" data-zh-caption="南京航空航天大学能热宇航团队获第五届中国“互联网+”大学生创新创业大赛金奖" data-en-caption="NUAA team at the 5th China “Internet Plus” College Students Innovation and Entrepreneurship Competition"></span>
+            <span class="photo-info"><span lang="zh-CN">2019 · 金奖</span><span lang="en">2019 · Gold Medal</span></span>
+            <span class="photo-title"><span lang="zh-CN">南航能热宇航团队 · 第五届中国“互联网+”大赛</span><span lang="en">NUAA team at the “Internet Plus” competition</span></span>
+          </button>
+      </div>
+    </section>
+  </section>
+</main>
+<footer><div class="container"><span>© 2026 Yan Shen</span><a href="mailto:meyans@ust.hk">meyans@ust.hk</a><a href="#profile"><span lang="zh-CN">返回顶部</span><span lang="en">Back to top</span></a></div></footer>
+<dialog id="figure-view" aria-labelledby="figure-heading" aria-describedby="figure-source">
+  <div class="figure-tools">
+    <h3 id="figure-heading"></h3>
+    <button type="button" id="figure-scale" aria-pressed="false">原始尺寸</button>
+    <button type="button" id="figure-close" autofocus aria-label="关闭原图"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="figure-scroll" tabindex="0"><img alt="" id="figure-image"></div>
+  <div id="figure-source"></div>
+</dialog>
+<dialog id="citation">
+  <div class="section-head"><h3>BibTeX</h3><button class="x" aria-label="关闭 Close"><svg><use href="#close"/></svg></button></div>
+  <pre id="citation-text" tabindex="0"></pre>
+  <div class="actions"><button class="primary" id="copy"><span lang="zh-CN">复制引用</span><span lang="en">Copy citation</span></button><a id="bib" download><span lang="zh-CN">下载 .bib</span><span lang="en">Download .bib</span></a></div>
+</dialog>
+<dialog id="viewer" aria-labelledby="shot-title" aria-describedby="shot-info">
+  <div class="viewer-controls">
+    <span id="shot-info"></span>
+    <button class="dismiss" aria-label="关闭照片 / Close photo" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <img id="large-photo" alt="">
+  <div class="viewer-bottom">
+    <p id="shot-title" aria-live="polite"></p>
+    <div class="browse">
+      <button id="prev-shot"><span lang="zh-CN">上一张</span><span lang="en">Previous</span></button>
+      <span id="shot-pos"></span>
+      <button id="next-shot"><span lang="zh-CN">下一张</span><span lang="en">Next</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="academic.js"></script>
+</body>
+</html>
